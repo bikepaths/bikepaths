@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "threshold_views": 1556,
+    "threshold_views": 1564,
     "total_qualifying": 180,
     "generated_at": "2026-10-27T16:42:30.128156Z",
-    "last_syndicated_at": "2026-11-19T19:00:30.575531+00:00",
+    "last_syndicated_at": "2026-11-21T19:00:25.489396+00:00",
     "interval_hours": 24,
-    "total_published_articles": 731,
+    "total_published_articles": 732,
     "target_pool_size": 183
   },
   "catalog": [
@@ -378,11 +378,11 @@
       "canonical_url": "https://bikepaths.org/blog/2023/08/molding-thoughts-and-censoring-opinions",
       "relative_path": "society/image/2023-08-04-22-33-32_society,culture,language,censorship,freedom_molding-thoughts-and-censoring-opinions.md",
       "views": 2552,
-      "syndicated": false,
-      "syndicated_at": null,
-      "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-20T19:00:24.057358+00:00",
+      "wayback_url": "https://web.archive.org/web/20261120190007/https://bikepaths.org/blog/2023/08/molding-thoughts-and-censoring-opinions",
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117650307402966965",
       "last_error": null
     },
     {
@@ -401,11 +401,11 @@
       "canonical_url": "https://bikepaths.org/blog/2023/09/depth-of-consciousness-and-end-of-life-experiences",
       "relative_path": "mind/image/2023-09-02-13-19-26_mind,psychology,cognition,consciousness,life-experience,resilience_depth-of-consciousness-and-end-of-life-experiences.md",
       "views": 2397,
-      "syndicated": false,
-      "syndicated_at": null,
-      "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-21T19:00:25.489396+00:00",
+      "wayback_url": "https://web.archive.org/web/20261121190007/https://bikepaths.org/blog/2023/09/depth-of-consciousness-and-end-of-life-experiences",
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117655969811129962",
       "last_error": null
     },
     {
