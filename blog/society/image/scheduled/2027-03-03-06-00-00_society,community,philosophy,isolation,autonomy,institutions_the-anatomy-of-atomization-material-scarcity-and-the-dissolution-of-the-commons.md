@@ -1,8 +1,7 @@
-<!--t The Anatomy of Atomization: Material Scarcity and the Dissolution of the Commons t-->
+<!--t Social Atomization: Material Scarcity and the Dissolution of the Commons t-->
 <!--d A systemic analysis of how material vulnerability forced historic human community, why industrial energy liquidated neighborly dependence, and the psychological cost of absolute autonomy. d-->
 <!--tag society,community,philosophy,isolation,autonomy,institutions tag-->
 <!--image https://bikepaths.org/blog/content/images/webp/industrial_residential_grid_isolation.webp image-->
-<!--exempt allow_parentheses exempt-->
 
 Modern loneliness is the natural fruit of an industrial machine that has steadily removed the daily need for human help. Writers often treat social isolation as a random flaw caused by phone screens or sudden cultural drift. That view mistakes the end result of modern economic life for an accident. For two hundred years, people have spent money to break their reliance on nearby neighbors. The quiet street and the locked front door show the deliberate triumph of human desires for privacy.
 

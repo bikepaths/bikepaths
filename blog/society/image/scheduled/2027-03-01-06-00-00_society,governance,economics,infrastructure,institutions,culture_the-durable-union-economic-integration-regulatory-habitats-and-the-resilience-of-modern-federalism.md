@@ -1,8 +1,7 @@
-<!--t The Durable Union: Economic Integration, Regulatory Habitats, and the Resilience of Modern Federalism t-->
+<!--t Economic Integration, Regulatory Habitats, and the Resilience of Modern Federalism t-->
 <!--d An analysis of American regional cultures, interstate supply chains, and why continental economic integration prevents national fracture. d-->
 <!--tag society,governance,economics,infrastructure,institutions,culture tag-->
 <!--image https://bikepaths.org/blog/content/images/webp/interstate_freight_logistics_hub.webp image-->
-<!--exempt allow_parentheses exempt-->
 
 Turn on any news broadcast and you will hear talk of national divorce. Commentators warn that political anger is pulling the continent apart, predicting that the states will soon split into hostile camps. The volume of partisan rhetoric makes this breakup look easy and inevitable.
 

@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "threshold_views": 1564,
+    "threshold_views": 1578,
     "total_qualifying": 180,
     "generated_at": "2026-10-27T16:42:30.128156Z",
-    "last_syndicated_at": "2026-11-21T19:00:25.489396+00:00",
+    "last_syndicated_at": "2026-11-26T19:00:41.245667+00:00",
     "interval_hours": 24,
-    "total_published_articles": 732,
-    "target_pool_size": 183
+    "total_published_articles": 734,
+    "target_pool_size": 184
   },
   "catalog": [
     {
@@ -423,11 +423,11 @@
       "canonical_url": "https://bikepaths.org/blog/2025/02/carl-jung-on-metanoia-from-ego-drama-to-theo-drama-in-psychological-transformation",
       "relative_path": "mind/image/2025-02-17-14-51-50_mind,psychology,transformation,individuation,jung_carl-jung-on-metanoia-from-ego-drama-to-theo-drama-in-psychological-transformation.md",
       "views": 2302,
-      "syndicated": false,
-      "syndicated_at": null,
-      "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-22T19:00:24.498538+00:00",
+      "wayback_url": "https://web.archive.org/web/20261122190007/https://bikepaths.org/blog/2025/02/carl-jung-on-metanoia-from-ego-drama-to-theo-drama-in-psychological-transformation",
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117661632043256367",
       "last_error": null
     },
     {
@@ -445,11 +445,11 @@
       "canonical_url": "https://bikepaths.org/blog/2024/10/pedaling-towards-freedom-overcoming-barriers-to-cycling-for-personal-and-societal-empowerment",
       "relative_path": "society/image/2024-10-05-08-36-00_society,cycling,freedom,community,empowerment_pedaling-towards-freedom-overcoming-barriers-to-cycling-for-personal-and-societal-empowerment.md",
       "views": 2226,
-      "syndicated": false,
-      "syndicated_at": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-23T19:00:42.370594+00:00",
       "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117667295535991946",
       "last_error": null
     },
     {
@@ -467,11 +467,11 @@
       "canonical_url": "https://bikepaths.org/blog/2024/08/banality-of-evil-in-the-modern-age",
       "relative_path": "society/image/2024-08-31-11-45-31_society,politics,philosophy,bureaucracy,ethics_banality-of-evil-in-the-modern-age.md",
       "views": 2211,
-      "syndicated": false,
-      "syndicated_at": null,
-      "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-24T19:00:24.309901+00:00",
+      "wayback_url": "https://web.archive.org/web/20261124190007/https://bikepaths.org/blog/2024/08/banality-of-evil-in-the-modern-age",
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117672956667493615",
       "last_error": null
     },
     {
@@ -489,11 +489,11 @@
       "canonical_url": "https://bikepaths.org/blog/2025/03/retrofitting-a-recumbent-bicycle-with-an-electric-hub-motor-and-front-wheel-generator",
       "relative_path": "technology/image/2025-03-02-17-19-43_technology,electric-bicycle,diy,cycling,efficiency_retrofitting-a-recumbent-bicycle-with-an-electric-hub-motor-and-front-wheel-generator.md",
       "views": 2193,
-      "syndicated": false,
-      "syndicated_at": null,
-      "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-25T19:00:24.791769+00:00",
+      "wayback_url": "https://web.archive.org/web/20261125190007/https://bikepaths.org/blog/2025/03/retrofitting-a-recumbent-bicycle-with-an-electric-hub-motor-and-front-wheel-generator",
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117678618996841389",
       "last_error": null
     },
     {
@@ -510,11 +510,11 @@
       "canonical_url": "https://bikepaths.org/blog/2023/05/hoboes-tramps-and-bums",
       "relative_path": "society/image/2023-05-26-23-37-53_society,history,sociology,homelessness_hoboes-tramps-and-bums.md",
       "views": 2189,
-      "syndicated": false,
-      "syndicated_at": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-26T19:00:41.245667+00:00",
       "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117684282394253221",
       "last_error": null
     },
     {
