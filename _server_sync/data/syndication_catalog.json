@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "threshold_views": 1578,
+    "threshold_views": 1590,
     "total_qualifying": 180,
     "generated_at": "2026-10-27T16:42:30.128156Z",
-    "last_syndicated_at": "2026-11-26T19:00:41.245667+00:00",
+    "last_syndicated_at": "2026-12-02T19:00:25.400201+00:00",
     "interval_hours": 24,
-    "total_published_articles": 734,
-    "target_pool_size": 184
+    "total_published_articles": 737,
+    "target_pool_size": 185
   },
   "catalog": [
     {
@@ -532,11 +532,11 @@
       "canonical_url": "https://bikepaths.org/blog/2024/06/characteristics-of-a-sigma-male",
       "relative_path": "society/image/2024-06-07-13-40-45_society,psychology,archetypes,social-dynamics,personality_characteristics-of-a-sigma-male.md",
       "views": 2154,
-      "syndicated": false,
-      "syndicated_at": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-27T19:00:40.828132+00:00",
       "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117689944665296198",
       "last_error": null
     },
     {
@@ -553,11 +553,11 @@
       "canonical_url": "https://bikepaths.org/blog/2024/06/the-ashtiname-of-muhammad-and-its-relevance-to-modern-religious-tolerance",
       "relative_path": "history/image/2024-06-03-18-03-30_history,systems,society,law_the-ashtiname-of-muhammad-and-its-relevance-to-modern-religious-tolerance.md",
       "views": 2143,
-      "syndicated": false,
-      "syndicated_at": null,
-      "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-28T19:00:25.922516+00:00",
+      "wayback_url": "https://web.archive.org/web/20261128190007/https://bikepaths.org/blog/2024/06/the-ashtiname-of-muhammad-and-its-relevance-to-modern-religious-tolerance",
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117695605978582342",
       "last_error": null
     },
     {
@@ -574,11 +574,11 @@
       "canonical_url": "https://bikepaths.org/blog/2025/04/clean-pots-prevent-soot",
       "relative_path": "skills/image/2025-04-24-07-45-33_bikecamp,nomad,reports,disciplines_clean-pots-prevent-soot.md",
       "views": 2126,
-      "syndicated": false,
-      "syndicated_at": null,
-      "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-29T19:00:28.018813+00:00",
+      "wayback_url": "https://web.archive.org/web/20261129190007/https://bikepaths.org/blog/2025/04/clean-pots-prevent-soot",
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117701268460444674",
       "last_error": null
     },
     {
@@ -596,11 +596,11 @@
       "canonical_url": "https://bikepaths.org/blog/2024/07/vince-everett-ellison-a-voice-of-insight-and-change",
       "relative_path": "society/image/2024-07-14-11-43-45_society,people,religion,freedom,politics_vince-everett-ellison-a-voice-of-insight-and-change.md",
       "views": 2112,
-      "syndicated": false,
-      "syndicated_at": null,
+      "syndicated": true,
+      "syndicated_at": "2026-11-30T19:00:42.522493+00:00",
       "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117706931711304716",
       "last_error": null
     },
     {
@@ -619,11 +619,11 @@
       "canonical_url": "https://bikepaths.org/blog/2025/01/the-right-to-say-no-empowering-personal-freedom-and-dignity",
       "relative_path": "mind/image/2025-01-15-01-23-48_mind,psychology,philosophy,autonomy,resilience,society_the-right-to-say-no-empowering-personal-freedom-and-dignity.md",
       "views": 2072,
-      "syndicated": false,
-      "syndicated_at": null,
-      "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "syndicated": true,
+      "syndicated_at": "2026-12-01T19:00:23.724063+00:00",
+      "wayback_url": "https://web.archive.org/web/20261201190006/https://bikepaths.org/blog/2025/01/the-right-to-say-no-empowering-personal-freedom-and-dignity",
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117712592801146642",
       "last_error": null
     },
     {
@@ -641,11 +641,11 @@
       "canonical_url": "https://bikepaths.org/blog/2024/09/stochastic-terrorism-exploring-systemic-violence-ahead-of-the-election",
       "relative_path": "history/image/2024-09-26-15-08-22_history,politics,rhetoric,violence,elections_stochastic-terrorism-exploring-systemic-violence-ahead-of-the-election.md",
       "views": 2052,
-      "syndicated": false,
-      "syndicated_at": null,
-      "wayback_url": null,
-      "indexnow_status": null,
-      "mastodon_url": null,
+      "syndicated": true,
+      "syndicated_at": "2026-12-02T19:00:25.400201+00:00",
+      "wayback_url": "https://web.archive.org/web/20261202190007/https://bikepaths.org/blog/2024/09/stochastic-terrorism-exploring-systemic-violence-ahead-of-the-election",
+      "indexnow_status": "Submitted (HTTP 200)",
+      "mastodon_url": "https://mastodon.social/@bikepaths/117718255218045411",
       "last_error": null
     },
     {
