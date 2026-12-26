@@ -3,7 +3,7 @@
 <!--tag society,media,internet,culture,psychology,algorithms tag-->
 <!--image https://bikepaths.org/blog/content/images/webp/digital_news_crowd_screens.webp image-->
 
-Imagine a flood gauge bolted to a concrete bridge pier above a wide river. Every morning, millions of gallons of brown water slide past the sensor at a steady pace, and the needle barely twitches. Only when a summer cloudburst sends a wall of muddy runoff crashing downstream tenfold above normal flow does the alarm bell ring across the valley.
+A flood gauge bolted to a concrete bridge pier above a wide river measures sudden surges rather than steady daily flow. Every morning, millions of gallons of brown water slide past the sensor at a steady pace, and the needle barely twitches. Only when a summer cloudburst sends a wall of muddy runoff crashing downstream tenfold above normal flow does the alarm bell ring across the valley.
 
 Observers often misread Google's annual Year in Search report because they expect it to measure the steady current of daily life. A casual reader might assume that a truthful summary of American attention would put daily weather forecasts at the top, followed by traffic routes and grocery prices. Google's methodology works like the flood gauge on the bridge instead of a flow meter. From 1 January through late November, engineers ignore everyday baseline traffic and isolate terms whose monthly search volume jumped at least 10 times higher than during the same month one year earlier.
 
