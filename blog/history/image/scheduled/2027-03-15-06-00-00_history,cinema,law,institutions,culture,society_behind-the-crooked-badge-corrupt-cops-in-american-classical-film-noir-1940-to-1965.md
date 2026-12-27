@@ -101,3 +101,7 @@ Behind that twenty-five-year evolution sits a plain human bargain linking studio
 Yet classic noir never broke its unwritten contract with the closing reel. From Webb Garwood bleeding out on desert clay to Barney Nolan stumbling down dark streets and Hank Quinlan sinking into dirty border water, every dirty badge manufactured between 1940 and 1965 had to confess or fall dead before the credits rolled. That unwavering demand for moral accounting draws the firm boundary between classical American film noir and the unrepentant police anti-heroes who marched across movie screens after the Production Code collapsed in 1968.
 
 Classical American film noir never denied that the badge could rot from the inside, yet it kept promising viewers that the machine built to punish crime would still catch its own before the house lights came up.
+
+---
+
+Explore additional 1950s titles rated 6.0 and higher in the <a href="https://bikepaths.org/topics/history/noir/index.php?sort=rating_desc&amp;decade=1950s&amp;genre=film-noir&amp;min_rating=6.0" target="_blank" rel="noopener">Bikepaths Film Noir Catalog</a>.

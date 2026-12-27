@@ -55,7 +55,7 @@ Fidelity Investments retirement data published during 2026 underscored how uneve
 | :--- | :--- | :--- | :--- |
 | Gold (Spot) | $3,500–$3,650 / oz | Down ~15%–16% YTD from highs | Held strong floor on sovereign demand |
 | Central Bank Gold | 675 t (Q1–Q3) + 40 t (Oct) | 321 t bought in Q3 (+6% YoY) | Poland and China led reserve buying |
-| Silver (Spot) | $42–$44 / oz | >$121 Jan peak; down ~35%–40% | Deleveraging crushed tight supply narrative |
+| Silver (Spot) | $42–$44 / oz | $121 Jan peak; down ~35%–40% | Deleveraging crushed tight supply narrative |
 | Bitcoin (BTC) | ~$49,500 | High ~$97.8k; low ~$40.9k Dec | Down ~43%–49%; $7.1B–$7.6B ETF outflows |
 | Nvidia (NVDA) | ~$141.83 ($3.4T cap) | Peak >$200 ($5.78T cap) | Committed ≥$70B into customer ecosystem |
 | S&P 500 | +8.5% to +9.8% YTD | Positive amid two Fed hikes | Nominal gains outpaced CPI moderately |
