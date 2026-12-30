@@ -31,6 +31,8 @@ Director Godfrey Reggio carried <a href="https://en.wikipedia.org/wiki/Koyaanisq
 <iframe src="https://ebd.cda.pl/620x368/2310923797" style="position: absolute; inset: 0; width: 100%; height: 100%; border: none;" scrolling="no" allowfullscreen name="v2" allow="encrypted-media"></iframe>
 </div>
 
+<p style="text-align: center; font-size: 0.85em; color: #666; margin-top: -1rem;"><em>Third-party stream hosted on CDA.pl; availability varies and ads may appear.</em></p>
+
 Removing dialogue allowed audiences worldwide to inspect imbalance without being lectured. Time-lapse cameras turned rushing subway commuters into streams of glowing liquid and sped cloud shadows across steel towers while Glass's pulsing organ chords underscored the mechanical tempo. Viewers recognized immediately why a desert farmer's vocabulary resonated inside modern cities. No mystic decree was required to feel the strain of acceleration outrunning human rest and natural replenishment.
 
 **Balance as Daily Craft**
