@@ -27,8 +27,8 @@ The Hopi Cultural Preservation Office similarly distinguishes living clan respon
 
 Director Godfrey Reggio carried <a href="https://en.wikipedia.org/wiki/Koyaanisqatsi" target="_blank" rel="noopener"><em>Koyaanisqatsi</em></a> beyond print into cinema during 1982 after consulting Hopi elder David Monongye on how to share the warning responsibly. Monongye, a respected religious leader from Hotevilla who had spent decades speaking at environmental forums including the 1972 United Nations conference in Stockholm, insisted that the teaching spoke to industrial excess worldwide. Working with composer Philip Glass, Reggio spent seven years shooting across desert canyons and dense American cities before assembling the film without spoken narration or actors, avoiding any temptation to turn mesa ceremonies into exotic backdrop. Slow desert clouds and wind-carved rock faces yielded gradually to assembly lines and speeding traffic at dusk.
 
-<div style="text-align: center; margin: 1.5rem 0;">
-<iframe title="vimeo-player" src="https://player.vimeo.com/video/383612403?h=0290fd3c80" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" allowfullscreen></iframe>
+<div style="position: relative; width: 100%; max-width: 800px; aspect-ratio: 16 / 9; margin: 1.5rem auto;">
+<iframe src="https://ebd.cda.pl/620x368/2310923797" style="position: absolute; inset: 0; width: 100%; height: 100%; border: none;" scrolling="no" allowfullscreen name="v2" allow="encrypted-media"></iframe>
 </div>
 
 Removing dialogue allowed audiences worldwide to inspect imbalance without being lectured. Time-lapse cameras turned rushing subway commuters into streams of glowing liquid and sped cloud shadows across steel towers while Glass's pulsing organ chords underscored the mechanical tempo. Viewers recognized immediately why a desert farmer's vocabulary resonated inside modern cities. No mystic decree was required to feel the strain of acceleration outrunning human rest and natural replenishment.
