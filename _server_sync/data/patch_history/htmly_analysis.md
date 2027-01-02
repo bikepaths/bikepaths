@@ -79,3 +79,23 @@
 - **Risk**: Since the sync uses `--delete`, the Mirror is always a reflection of the Live environment; local changes in the Mirror will be overwritten by the Live state during the sync.
 
 
+
+---
+
+## 5. Upgrade & Reinitialization Runbook (v3.1.1 -> v3.1.2)
+
+- **Applied:** 2027-01-01 (surgical patch merge; do **NOT** use the built-in HTMLy updater).
+- **Backup:** `/home/user0/backups/blog_pre_v3.1.2_20270101_190835.tar.gz`
+- **Customizations Preserved:**
+  - `system/admin/admin.php`: `rename_comments()`, `delete_comments()`, `get_url_from_file()` + upstream `isPathAllowed()` guards.
+  - `system/htmly.php`: `?? null` PHP 8 fixes, `post("/comments/submit")`, `require_once custom_logic.php` + upstream `die;` after login redirects, `$CanonicalPageNum`, and `mfa_secret` preservation.
+  - `system/includes/dispatch.php`: theme `lang/en_US.ini` override loader + upstream `_h()` removal in `get_search_query()`.
+  - `system/includes/functions.php`: `|| $req == "/"` check + upstream `slashUrl()` removal and `$page = null` in `generate_meta()`.
+  - `themes/blog/layout.html.php`: sidebar Tags (`tag_cloud()`) widget removed (commit `ea66fcd`).
+- **Next Future Upgrade Procedure:**
+  1. Tar backup `index.php`, `system/`, `themes/blog/`, `cache/installedVersion.json` to `/home/user0/backups/`.
+  2. Fetch the exact upstream diff (`https://github.com/danpros/htmly/compare/<old>...<new>.diff`).
+  3. Always diff live files against the **upstream release tag** (not stale `htmly.php.orig`).
+  4. Run `patch --dry-run -p1 -F2`, merge conflicting hunks manually, run `php -l` on every modified PHP file.
+  5. Remove `*.orig` / `*.rej`, clear HTMLy cache via Admin UI, verify HTTP 200 (and `403` on `/blog/cache/`).
+  6. Update this runbook and run `/home/user0/bin/bikepaths-sync`.

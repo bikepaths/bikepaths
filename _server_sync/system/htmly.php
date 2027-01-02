@@ -119,7 +119,7 @@ get('/index', function () {
             'title' => generate_title('is_front', null),
             'description' => safe_html(strip_tags(blog_description())),
             'canonical' => site_url() . $CanonicalPageNum,
-            'metatags' => generate_meta(null, null),
+            'metatags' => generate_meta(null, null, $CanonicalPageNum),
             'page' => $page,
             'posts' => $posts,
             'taxonomy' => $tblog,
@@ -355,7 +355,7 @@ get('/author/:name', function ($name) {
         'title' => generate_title('is_profile', $author),
         'description' => $author->description,
         'canonical' => $author->url . $CanonicalPageNum,
-        'metatags' => generate_meta('is_profile', $author),
+        'metatags' => generate_meta('is_profile', $author, $CanonicalPageNum),
         'page' => $page,
         'posts' => $posts,
         'about' => $author->about,
@@ -422,6 +422,7 @@ post('/edit/profile', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     
     $field = array();
@@ -654,6 +655,7 @@ post('/edit/frontpage', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     
     $field = array();
@@ -762,6 +764,7 @@ post('/add/content', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     
     $field = array();
@@ -949,6 +952,7 @@ post('/add/page', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     
     $field = array();
@@ -1191,6 +1195,7 @@ post('/add/category', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     $proper = is_csrf_proper(from($_REQUEST, 'csrf_token'));
     $title = from($_REQUEST, 'title');
@@ -1773,6 +1778,7 @@ post('/admin/import', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     $proper = is_csrf_proper(from($_REQUEST, 'csrf_token'));
     $url = from($_REQUEST, 'url');
@@ -2924,15 +2930,17 @@ post('/admin/users/:username/edit', function () {
         $user = $_SESSION[site_url()]['user'];
         $role = user('role', $user);
         $old_password = user('password', $username);
+        $mfa_secret = user('mfa_secret', $username);
         if ($role === 'admin') {
             $file = 'config/users/' . $username . '.ini';
             if (file_exists($file)) {
                 if (empty($new_password)) {
                     file_put_contents($file, "password = " . $old_password . "\n" .
                         "encryption = password_hash\n" .
-                        "role = " . $user_role . "\n", LOCK_EX);
+                        "role = " . $user_role . "\n" .
+                        "mfa_secret = " . $mfa_secret . "\n", LOCK_EX);
                 } else {
-                    update_user($username, $new_password, $user_role);
+                    update_user($username, $new_password, $user_role, $mfa_secret);
                 }
             }
             $redir = site_url() . 'admin/users';
@@ -3733,7 +3741,7 @@ get('/category/:category', function ($category) {
         'title' => generate_title('is_category', $desc),
         'description' => $desc->description,
         'canonical' => $desc->url . $CanonicalPageNum,
-        'metatags' => generate_meta('is_category', $desc),
+        'metatags' => generate_meta('is_category', $desc, $CanonicalPageNum),
         'page' => $page,
         'posts' => $posts,
         'category' => $desc,
@@ -3820,6 +3828,7 @@ post('/category/:category/edit', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
 
     $title = from($_REQUEST, 'title');
@@ -4003,7 +4012,7 @@ get('/type/:type', function ($type) {
         'title' => generate_title('is_type', $ttype),
         'description' => $ttype->description,
         'canonical' => $ttype->url . $CanonicalPageNum,
-        'metatags' => generate_meta('is_type', $ttype),
+        'metatags' => generate_meta('is_type', $ttype, $CanonicalPageNum),
         'page' => $page,
         'posts' => $posts,
         'type' => $ttype,
@@ -4100,7 +4109,7 @@ get('/tag/:tag', function ($tag) {
         'title' => generate_title('is_tag', $ttag),
         'description' => $ttag->description,
         'canonical' => $ttag->url . $CanonicalPageNum,
-        'metatags' => generate_meta('is_tag', $ttag),
+        'metatags' => generate_meta('is_tag', $ttag, $CanonicalPageNum),
         'page' => $page,
         'posts' => $posts,
         'tag' => $ttag,
@@ -4207,7 +4216,7 @@ get('/archive/:req', function ($req) {
         'title' => generate_title('is_archive', $tarchive),
         'description' => $tarchive->description,
         'canonical' => $tarchive->url . $CanonicalPageNum,
-        'metatags' => generate_meta('is_archive', $tarchive),
+        'metatags' => generate_meta('is_archive', $tarchive, $CanonicalPageNum),
         'page' => $page,
         'posts' => $posts,
         'archive' => $tarchive,
@@ -4320,7 +4329,7 @@ get('/search/:keyword', function ($keyword) {
         'title' => generate_title('is_search', $tsearch),
         'description' => $tsearch->description,
         'canonical' => $tsearch->url . $CanonicalPageNum,
-        'metatags' => generate_meta('is_search', $tsearch),
+        'metatags' => generate_meta('is_search', $tsearch, $CanonicalPageNum),
         'page' => $page,
         'posts' => $posts,
         'search' => $tsearch,
@@ -4575,6 +4584,7 @@ post('/'. permalink_type() .'/:name/edit', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     
     $field = array();
@@ -4940,7 +4950,7 @@ get('/:static', function ($static) {
             'title' => generate_title('is_blog', null),
             'description' => blog_title() . ' ' . blog_string(),
             'canonical' => site_url() . blog_path() . $CanonicalPageNum,
-            'metatags' => generate_meta('is_blog', null),
+            'metatags' => generate_meta('is_blog', null, $CanonicalPageNum),
             'page' => $page,
             'posts' => $posts,
             'taxonomy' => $tblog,
@@ -5081,6 +5091,7 @@ post('/:static/add', function ($static) {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     
     $field = array();
@@ -5203,6 +5214,7 @@ post('/:static/edit', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     
     $field = array();
@@ -5514,6 +5526,7 @@ post('/:static/:sub/edit', function ($static, $sub) {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     
     $field = array();
@@ -5852,6 +5865,7 @@ post('/:year/:month/:name/edit', function () {
     if(!login()) {
         $login = site_url() . 'login';
         header("location: $login");
+        die;
     }
     
     $field = array();
