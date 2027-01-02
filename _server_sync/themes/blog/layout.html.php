@@ -202,16 +202,6 @@
 
 
 
-                <aside class="category-list aside section">
-                    <div class="section-inner">
-                        <h2 class="heading"><?php echo i18n("Tags");?></h2>
-                        <div class="content">
-                        <div class="tagcloud">
-                        <?php echo tag_cloud();?>
-                        </div>
-                        </div><!--//content-->
-                    </div><!--//section-inner-->
-                </aside><!--//section-->
 
 
 
